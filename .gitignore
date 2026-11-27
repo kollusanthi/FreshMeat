@@ -20,3 +20,5 @@ venv/
 # IDE files
 .vscode/
 .git_backup/
+adminportal_git_backup/
+Customer_portal_git_backup/
